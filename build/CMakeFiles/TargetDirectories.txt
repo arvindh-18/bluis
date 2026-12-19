@@ -1,0 +1,3 @@
+/home/arvindh/Desktop/dev/tenis/build/CMakeFiles/app.dir
+/home/arvindh/Desktop/dev/tenis/build/CMakeFiles/edit_cache.dir
+/home/arvindh/Desktop/dev/tenis/build/CMakeFiles/rebuild_cache.dir
